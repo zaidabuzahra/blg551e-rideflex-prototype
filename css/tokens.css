@@ -1,0 +1,78 @@
+/* ============================================================
+   DESIGN TOKENS — the only file to edit for a visual redesign.
+   Colours, type scale, spacing, radii, shadows and motion.
+   Taken from the Phase Two Figma screens (orange / black / neutral).
+   ============================================================ */
+:root {
+  /* Brand + semantic colours */
+  --c-accent: #e07a10;          /* primary orange (tiers, highlights) */
+  --c-accent-ink: #9a4f00;      /* orange text on light backgrounds (AA) */
+  --c-accent-soft: #fdf0e1;     /* orange tint fields */
+  --c-ink: #1b1b1d;             /* primary text, primary buttons */
+  --c-ink-2: #55565b;           /* secondary text */
+  --c-ink-3: #6f7076;           /* tertiary text / captions (AA on white) */
+  --c-line: #e6e6e3;            /* dividers */
+  --c-surface: #ffffff;         /* cards, sheets */
+  --c-surface-2: #f4f4f1;       /* secondary buttons, chips */
+  --c-bg: #fafaf8;              /* screen background */
+  --c-danger: #c8322a;
+  --c-danger-soft: #fdecea;
+  --c-success: #1c7f47;
+  --c-success-soft: #e6f4ec;
+  --c-warn-soft: #fff3cf;
+  --c-warn-ink: #7a5600;
+  --c-info-soft: #eaf1fd;
+  --c-info-ink: #1d4fa8;
+
+  /* Tier colours (ideal / acceptable / maximum) */
+  --tier-ideal: #e07a10;
+  --tier-acc: #1b1b1d;
+  --tier-max: #8a8b90;
+
+  /* Map */
+  --map-bg: #eeeeea;
+  --map-block: #e0e0db;
+  --map-park: #dfe9da;
+  --map-road: #ffffff;
+  --map-route: #e07a10;
+
+  /* Type */
+  --font: "Inter", -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --fs-xs: 12px;
+  --fs-sm: 13px;
+  --fs-md: 15px;
+  --fs-lg: 17px;
+  --fs-xl: 22px;
+  --fs-2xl: 28px;
+  --fw-reg: 400;
+  --fw-med: 500;
+  --fw-semi: 600;
+  --fw-bold: 700;
+
+  /* Spacing (8-pt grid, with 4 for tight spots) */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-8: 32px;
+
+  /* Radii */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 24px;
+  --r-pill: 999px;
+
+  /* Elevation */
+  --sh-1: 0 1px 2px rgba(0,0,0,.06), 0 1px 1px rgba(0,0,0,.04);
+  --sh-2: 0 6px 18px rgba(0,0,0,.10);
+  --sh-3: 0 18px 50px rgba(0,0,0,.22);
+
+  /* Touch + motion */
+  --tap: 44px;
+  --t-fast: 140ms;
+  --t-med: 260ms;
+  --ease: cubic-bezier(.2,.8,.2,1);
+}
